@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organizador de Tarefas</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container-principal">
+    <aside class="barra-lateral">
+        <h2>TareFeita</h2>
+        <nav>
+            <button class="botao-menu ativo" data-filtro="all">Todas</button>
+            <button class="botao-menu" data-filtro="pending">Pendentes</button>
+            <button class="botao-menu" data-filtro="completed">Concluídas</button>
+        </nav>
+    </aside>
+
+    <main class="conteudo">
+        <header class="cabecalho">
+            <h1>Organizador de Tarefas</h1>
+            <input type="text" id="campoPesquisa" placeholder="Pesquisar tarefa...">
+        </header>
+
+        <section class="area-estatisticas">
+            <div class="cartao-estatistica"><h3 id="totalTarefas">0</h3><p>Total</p></div>
+            <div class="cartao-estatistica"><h3 id="tarefasPendentes">0</h3><p>Pendentes</p></div>
+            <div class="cartao-estatistica"><h3 id="tarefasConcluidas">0</h3><p>Concluídas</p></div>
+        </section>
+
+        <section class="area-formulario">
+            <input type="text" id="nomeTarefa" placeholder="Nome da tarefa">
+            <select id="prioridadeTarefa">
+                <option>Baixa</option>
+                <option>Média</option>
+                <option>Alta</option>
+            </select>
+            <input type="date" id="dataTarefa">
+            <button id="botaoAdicionar">Adicionar</button>
+        </section>
+
+        <section id="listaTarefas"></section>
+    </main>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

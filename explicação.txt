@@ -1,0 +1,8 @@
+Tarefeita
+Participantes: Guilherme de Souza Jesus e Kauã Kazuy Shimo Batista
+
+O sistema criado é uma ferramenta que ajuda a organizar as tarefas do dia a dia de maneira fácil. Com ele, é possível cadastrar tarefas, definir quais são as mais importantes, informar quando elas precisam ser feitas, alterar informações, remover tarefas que não são mais necessárias e marcar as que já foram concluídas. Além disso, o sistema tem recursos como filtros e busca para facilitar a visualização e o gerenciamento das tarefas.
+
+Para criar o sistema, foram usadas tecnologias como HTML, CSS e JavaScript. O HTML foi usado para criar a estrutura da página, o CSS para deixar a página bonita e o JavaScript para fazer o sistema funcionar. As tarefas são guardadas em uma lista especial, que contém informações como o nome da tarefa, sua prioridade, data e se já foi concluída.
+
+A principal ideia do sistema é atualizar essa lista sempre que o usuário faz algo. Se o usuário adiciona, altera, conclui ou remove uma tarefa, os dados são atualizados e a página é atualizada em tempo real para mostrar as mudanças. Também foi usado o LocalStorage para salvar as tarefas no navegador, então os dados ficam guardados mesmo se a página for fechada ou atualizada.
