@@ -1,6 +1,8 @@
 Tarefeita
 Participantes: Guilherme de Souza Jesus e Kauã Kazuy Shimo Batista
 
+Utilização do sistema: Escreva o nome da tarefa, adicione a prioridade e até que data ela deve ser concluida. Os botões de Pendentes e Concluídas não abrem outras telas, apenas filtram as que você já colocou. Após colocar uma tarefa você pode finalizar, editar ou excluir a mesma.
+
 O sistema criado é uma ferramenta que ajuda a organizar as tarefas do dia a dia de maneira fácil. Com ele, é possível cadastrar tarefas, definir quais são as mais importantes, informar quando elas precisam ser feitas, alterar informações, remover tarefas que não são mais necessárias e marcar as que já foram concluídas. Além disso, o sistema tem recursos como filtros e busca para facilitar a visualização e o gerenciamento das tarefas.
 
 Para criar o sistema, foram usadas tecnologias como HTML, CSS e JavaScript. O HTML foi usado para criar a estrutura da página, o CSS para deixar a página bonita e o JavaScript para fazer o sistema funcionar. As tarefas são guardadas em uma lista especial, que contém informações como o nome da tarefa, sua prioridade, data e se já foi concluída.
